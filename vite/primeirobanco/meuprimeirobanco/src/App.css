@@ -1,0 +1,103 @@
+:root {
+  --fundo: #eef1f6;
+  --superficie: #ffffff;
+  --tinta: #14181f;
+  --apoio: #5b6475;
+  --linha: #cfd5e0;
+  --destaque: #2f3fd0;
+  --destaque-escuro: #2330a8;
+  --erro: #b3261e;
+  --ok: #17703f;
+}
+
+.pagina {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 24px 16px;
+  background: var(--fundo);
+  color: var(--tinta);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+.cadastro {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  padding: 32px;
+  background: var(--superficie);
+  border: 1px solid var(--linha);
+  border-radius: 12px;
+  text-align: left;
+}
+
+.cadastro h1 {
+  margin: 0 0 4px;
+  font-size: 28px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.cadastro .apoio {
+  margin: 0 0 20px;
+  color: var(--apoio);
+  font-size: 15px;
+}
+
+.cadastro label {
+  margin: 14px 0 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cadastro input {
+  padding: 10px 12px;
+  font: inherit;
+  color: var(--tinta);
+  background: var(--superficie);
+  border: 1px solid var(--linha);
+  border-radius: 8px;
+}
+
+.cadastro input:focus-visible {
+  outline: 2px solid var(--destaque);
+  outline-offset: 1px;
+  border-color: var(--destaque);
+}
+
+.cadastro button {
+  margin-top: 24px;
+  padding: 12px;
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: var(--destaque);
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.cadastro button:hover:not(:disabled) {
+  background: var(--destaque-escuro);
+}
+
+.cadastro button:focus-visible {
+  outline: 2px solid var(--tinta);
+  outline-offset: 2px;
+}
+
+.cadastro button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.status {
+  min-height: 1.4em;
+  margin: 14px 0 0;
+  font-size: 14px;
+}
+
+.status.erro { color: var(--erro); }
+.status.sucesso { color: var(--ok); }
+
