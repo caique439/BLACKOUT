@@ -1,8 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, Navigate, useNavigate, useParams } from "react-router-dom";
 import "./EditarUsuario.css";
-import "./EditarUsuario.css";
-import { ESTADOS, formatarTelefone, somenteNumeros } from "../formatadores";
+import { ESTADOS, formatarTelefone, somenteNumeros } from "./formatadores";
 
 const API_URL = "http://192.168.0.6:3000/Usuarios";
 
