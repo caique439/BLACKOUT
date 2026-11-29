@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link, useNavigate, useParams } from "react-router-dom";
+import { Link, Navigate, useNavigate, useParams } from "react-router-dom";
 import "./EditarUsuario.css";
 import "./EditarUsuario.css";
 import { ESTADOS, formatarTelefone, somenteNumeros } from "../formatadores";
