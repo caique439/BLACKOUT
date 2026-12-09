@@ -1,13 +1,17 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";           // 👈 1) importar
 import "./Login.css";
 
+
 function Login({ onLogin }) {
+  const navigate = useNavigate();                         // 👈 2) criar o navigate
   const [form, setForm] = useState({
     emailUsuario: "",
     senhaUsuario: "",
   });
   const [erro, setErro] = useState("");
   const [carregando, setCarregando] = useState(false);
+
 
   function handleChange(event) {
     const { name, value } = event.target;
@@ -35,7 +39,7 @@ function Login({ onLogin }) {
       }
 
       onLogin?.({ usuario: data.usuario, token: data.token });
-      window.location.href = "/Produtos";
+      navigate("/criar-camisa");
     } catch (error) {
       setErro(error.message);
     } finally {

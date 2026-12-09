@@ -83,7 +83,7 @@ function CriarCamisa() {
       </section>
 
       <section className="camisa-controles">
-        <h1>Crie sua camisa</h1>
+        <h2>Crie sua camisa</h2>
 
         <label>Cor da camisa
           <input type="color" name="corCamisa" value={design.corCamisa} onChange={handleChange} />

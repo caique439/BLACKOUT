@@ -1,19 +1,11 @@
 import "./App.css";
 import { useMemo, useState } from "react";
-
-import { useNavigate } from "react-router-dom";
-
-function Login({ onLogin }) {
-  const navigate = useNavigate();
-  // ...
-  onLogin?.({ usuario: data.usuario, token: data.token });
-  navigate("/criar-camisa");
-}
-
+import { Link, Navigate, Route, Routes } from "react-router-dom";
 import Login from "./Componentes/Login/Login";
 import CadastroUsuario from "./Componentes/Cadastro/CadastroUsuario";
 import ListaUsuarios from "./Componentes/ListaUsuarios/ListaUsuarios";
 import EditarUsuario from "./Componentes/EditarUsuario/EditarUsuario";
+import CriarCamisa from "./Componentes/CriarCamisa/CriarCamisa";
 
 function getUsuarioSessao() {
   try {
@@ -57,7 +49,12 @@ function App() {
 
   return (
     <>
-    
+    <div className="titulo">
+      <h1>O melhor site para criar as melhores camisas.</h1>
+      <h2>Desde camisas para trabalho até camisas para competições!</h2>
+    </div>
+
+
     <nav className="app-nav">
           <Link to="/login">Login</Link>  
           <Link to="/CadastroUsuario">Cadastro</Link>
@@ -65,6 +62,10 @@ function App() {
 
       <Routes>
         <Route path="/login" element={<Login onLogin={handleLogin} />} />
+
+        <Route path="/criar-camisa"
+        element={<ProtectedRoute><CriarCamisa /></ProtectedRoute>}></Route>
+        
 
         <Route path="/CadastroUsuario" element={<CadastroUsuario />} />
         <Route path="/Usuarios" element={<ProtectedRoute adminOnly><ListaUsuarios /></ProtectedRoute>} />
