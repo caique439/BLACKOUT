@@ -19,5 +19,8 @@
     "prisma": "^7.10.0",
     "prisma-client": "^0.0.0",
     "pug": "2.0.0-beta11"
+  },
+  "devDependencies": {
+    "@prisma/prisma7": "^7.10.1"
   }
 }

@@ -1,11 +1,19 @@
 import "./App.css";
 import { useMemo, useState } from "react";
-import { Link, Navigate, Route, Routes } from "react-router-dom";
+
+import { useNavigate } from "react-router-dom";
+
+function Login({ onLogin }) {
+  const navigate = useNavigate();
+  // ...
+  onLogin?.({ usuario: data.usuario, token: data.token });
+  navigate("/criar-camisa");
+}
+
 import Login from "./Componentes/Login/Login";
 import CadastroUsuario from "./Componentes/Cadastro/CadastroUsuario";
 import ListaUsuarios from "./Componentes/ListaUsuarios/ListaUsuarios";
-import EditarUsuario from "./Componentes/EditarUsuario/EditarUsuario"
-
+import EditarUsuario from "./Componentes/EditarUsuario/EditarUsuario";
 
 function getUsuarioSessao() {
   try {

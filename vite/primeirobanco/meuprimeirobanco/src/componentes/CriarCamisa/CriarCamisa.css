@@ -1,0 +1,27 @@
+.camisa-page {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 32px;
+  padding: 32px clamp(16px, 4vw, 48px);
+  text-align: left;
+}
+
+.camisa-preview { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.camisa-svg { width: min(100%, 460px); }
+
+.lado-toggle { display: flex; gap: 8px; }
+.lado-toggle button { padding: 8px 16px; border: 1px solid var(--border); border-radius: 8px; background: transparent; color: var(--text-h); cursor: pointer; }
+.lado-toggle button.ativo { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+.camisa-controles { display: flex; flex-direction: column; gap: 14px; }
+.camisa-controles label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; color: var(--text-h); }
+.camisa-controles input, .camisa-controles select { padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; font: inherit; }
+.camisa-controles input[type="color"] { height: 44px; padding: 4px; }
+.camisa-controles button { padding: 12px; border: 0; border-radius: 8px; background: var(--accent); color: #fff; font-weight: 700; cursor: pointer; }
+
+.sucesso { padding: 10px 12px; border-radius: 8px; background: #eafaf1; color: #196b3d; }
+.erro { padding: 10px 12px; border-radius: 8px; background: #fdecec; color: #b42318; }
+
+@media (max-width: 800px) {
+  .camisa-page { grid-template-columns: 1fr; }
+}
