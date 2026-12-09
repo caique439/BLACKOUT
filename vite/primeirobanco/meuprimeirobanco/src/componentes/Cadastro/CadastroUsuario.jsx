@@ -4,9 +4,9 @@ import { ESTADOS, formatarCpf, formatarTelefone, somenteNumeros } from "../forma
 
 const FORM_INICIAL = {
   cpf: "",
-  nomeUsuario: "",
-  emailUsuario: "",
-  senhaUsuario: "",
+  nome: "",
+  email: "",
+  senha: "",
   telefone: "",
   endereco: "",
   bairro: "",
@@ -100,8 +100,8 @@ function CadastroUsuario() {
             Nome
             <input
               type="text"
-              name="nomeUsuario"
-              value={form.nomeUsuario}
+              name="nome"
+              value={form.nome}
               onChange={handleChange}
               placeholder="Digite o nome"
               required
@@ -112,8 +112,8 @@ function CadastroUsuario() {
             E-mail
             <input
               type="email"
-              name="emailUsuario"
-              value={form.emailUsuario}
+              name="email"
+              value={form.email}
               onChange={handleChange}
               placeholder="Digite o e-mail"
               required
@@ -193,8 +193,8 @@ function CadastroUsuario() {
             Senha
             <input
               type="password"
-              name="senhaUsuario"
-              value={form.senhaUsuario}
+              name="senha"
+              value={form.senha}
               onChange={handleChange}
               placeholder="Digite a senha"
               required

@@ -105,8 +105,8 @@ function ListaUsuarios() {
                 {usuarios.map((usuario) => (
                   <tr key={usuario.cpf}>
                     <td>{formatarCpf(usuario.cpf)}</td>
-                    <td>{usuario.nomeUsuario}</td>
-                    <td>{usuario.emailUsuario}</td>
+                    <td>{usuario.nome}</td>
+                    <td>{usuario.email}</td>
                     <td>{formatarTelefone(usuario.telefone || "")}</td>
                     <td>
                       {[usuario.cidade, usuario.estado].filter(Boolean).join("/")}

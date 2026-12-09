@@ -42,9 +42,9 @@ router.get("/:cpf", async function (req, res) {
 // POST /Usuarios
 router.post("/", async function (req, res) {
   try {
-    const { cpf, nomeUsuario, emailUsuario, senhaUsuario } = req.body;
+    const { cpf, nome, email, senha } = req.body;
 
-    if (!cpf || !nomeUsuario || !emailUsuario || !senhaUsuario) {
+    if (!cpf || !nome || !email || !senha) {
       return res.status(400).json({
         error: "CPF, nome, e-mail e senha são obrigatórios."
       });
@@ -53,9 +53,9 @@ router.post("/", async function (req, res) {
     const usuario = await prisma.usuarios.create({
       data: {
         cpf,
-        nomeUsuario,
-        emailUsuario,
-        senhaUsuario
+        nome,
+        email,
+        senha
       }
     });
 
@@ -79,14 +79,14 @@ router.post("/", async function (req, res) {
 router.put("/:cpf", async function (req, res) {
   try {
     const { cpf } = req.params;
-    const { nomeUsuario, emailUsuario, senhaUsuario } = req.body;
+    const { nome, email, senha } = req.body;
 
     const usuarioAtualizado = await prisma.usuarios.update({
       where: { cpf },
       data: {
-        nomeUsuario,
-        emailUsuario,
-        senhaUsuario
+        nome,
+        email,
+        senha
       }
     });
 

@@ -6,8 +6,8 @@ import "./Login.css";
 function Login({ onLogin }) {
   const navigate = useNavigate();                         // 👈 2) criar o navigate
   const [form, setForm] = useState({
-    emailUsuario: "",
-    senhaUsuario: "",
+    email: "",
+    senha: "",
   });
   const [erro, setErro] = useState("");
   const [carregando, setCarregando] = useState(false);
@@ -58,8 +58,8 @@ function Login({ onLogin }) {
             E-mail
             <input
               type="email"
-              name="emailUsuario"
-              value={form.emailUsuario}
+              name="email"
+              value={form.email}
               onChange={handleChange}
               placeholder="Digite o e-mail"
               required
@@ -70,8 +70,8 @@ function Login({ onLogin }) {
             Senha
             <input
               type="password"
-              name="senhaUsuario"
-              value={form.senhaUsuario}
+              name="senha"
+              value={form.senha}
               onChange={handleChange}
               placeholder="Digite a senha"
               required

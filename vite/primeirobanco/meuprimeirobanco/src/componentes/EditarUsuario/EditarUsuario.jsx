@@ -9,9 +9,9 @@ function EditarUsuario() {
   const { cpf } = useParams();
   const navigate = useNavigate();
   const [form, setForm] = useState({
-    nomeUsuario: "",
-    emailUsuario: "",
-    senhaUsuario: "",
+    nome: "",
+    email: "",
+    senha: "",
     telefone: "",
     endereco: "",
     bairro: "",
@@ -38,9 +38,9 @@ function EditarUsuario() {
         }
 
         setForm({
-          nomeUsuario: data.nomeUsuario || "",
-          emailUsuario: data.emailUsuario || "",
-          senhaUsuario: data.senhaUsuario || "",
+          nome: data.nome || "",
+          email: data.email || "",
+          senha: data.senha || "",
           telefone: formatarTelefone(data.telefone || ""),
           endereco: data.endereco || "",
           bairro: data.bairro || "",
@@ -115,11 +115,11 @@ function EditarUsuario() {
           <form onSubmit={handleSubmit} className="editar-form">
             <label>
               Nome
-              <input name="nomeUsuario" value={form.nomeUsuario} onChange={handleChange} required />
+              <input name="nome" value={form.nome} onChange={handleChange} required />
             </label>
             <label>
               E-mail
-              <input type="email" name="emailUsuario" value={form.emailUsuario} onChange={handleChange} required />
+              <input type="email" name="email" value={form.email} onChange={handleChange} required />
             </label>
             <label>
               Telefone
@@ -161,7 +161,7 @@ function EditarUsuario() {
 
             <label>
               Senha
-              <input type="password" name="senhaUsuario" value={form.senhaUsuario} onChange={handleChange} required />
+              <input type="password" name="senha" value={form.senha} onChange={handleChange} required />
             </label>
             <button type="submit" disabled={salvando}>
               {salvando ? "Salvando..." : "Salvar alterações"}
