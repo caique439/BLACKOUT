@@ -50,7 +50,7 @@ router.post("/", async function (req, res) {
       });
     }
 
-    const usuario = await prisma.usuarios.create({
+    const usuario = await prisma.cliente.create({
       data: {
         cpf,
         nome,

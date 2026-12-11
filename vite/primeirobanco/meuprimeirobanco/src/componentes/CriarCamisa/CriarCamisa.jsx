@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "./CriarCamisa.css";
 
-const API_URL = "http://192.168.0.6:3000/Camisas";
+const API_URL = "http://localhost:3000/Camisas";
 
 const DESIGN_INICIAL = {
   corCamisa: "#7b52ab",

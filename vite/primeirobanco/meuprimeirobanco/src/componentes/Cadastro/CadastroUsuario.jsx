@@ -51,7 +51,7 @@ function CadastroUsuario() {
         telefone: somenteNumeros(form.telefone),
       };
 
-      const response = await fetch("http://192.168.0.6:3000/Usuarios", {
+      const response = await fetch("http://localhost:3000/Usuarios", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
